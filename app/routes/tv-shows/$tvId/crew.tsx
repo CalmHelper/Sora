@@ -42,10 +42,6 @@ const CrewPage = () => {
         },
       }}
     >
-      {/*
-        TODO: Need react virtual to load this list
-        This list has a lot of items, so i limit it to 24 items until we install react virtual
-      */}
       {crew && crew.length > 0 && (
         <PeopleList listType="grid" items={crew} listName="Crew" virtual />
       )}

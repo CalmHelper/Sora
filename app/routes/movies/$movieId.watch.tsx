@@ -10,7 +10,7 @@ import { isDesktop } from 'react-device-detect';
 import ArtPlayer from '~/src/components/elements/player/ArtPlayer';
 import AspectRatio from '~/src/components/elements/aspect-ratio/AspectRatio';
 import i18next from '~/i18n/i18next.server';
-import { getMovieDetail, getMovieTranslations } from '~/services/tmdb/tmdb.server';
+import { getMovieDetail, getTranslations } from '~/services/tmdb/tmdb.server';
 import {
   getMovieSearch,
   getMovieInfo,
@@ -63,7 +63,7 @@ export const loader: LoaderFunction = async ({ request, params }) => {
       );
     }
   } else {
-    const translations = await getMovieTranslations('movie', mid);
+    const translations = await getTranslations('movie', mid);
     const findTranslation = translations?.translations.find((item) => item.iso_639_1 === 'en');
     if (findTranslation) {
       search = await getMovieSearch(findTranslation.data?.title || '');
