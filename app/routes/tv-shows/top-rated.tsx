@@ -16,13 +16,13 @@ import { CACHE_CONTROL } from '~/utils/server/http';
 import MediaList from '~/components/media/MediaList';
 
 export const meta: MetaFunction = () => ({
-  title: 'Watch Top Rated movies and tv shows free | Sora',
+  title: 'Top Rated TV shows | Sora',
   description:
     'Official Sora website to watch movies online HD for free, Watch TV show & TV series and Download all movies and series FREE',
   keywords:
     'watch free movies, free movies to watch online, watch movies online free, free movies streaming, free movies full, free movies download, watch movies hd, movies to watch',
   'og:url': 'https://sora-anime.vercel.app/tv-shows/top-rated',
-  'og:title': 'Watch Top Rated movies and tv shows free | Sora',
+  'og:title': 'Top Rated TV shows | Sora',
   'og:description':
     'Official Sora website to watch movies online HD for free, Watch TV show & TV series and Download all movies and series FREE',
 });
@@ -92,7 +92,7 @@ const ListTvShows = () => {
           listType="grid"
           showListTypeChangeButton
           items={shows.items}
-          listName={t('topRatedTv')}
+          listName={t('top-rated-tv-shows')}
           genresMovie={rootData?.genresMovie}
           genresTv={rootData?.genresTv}
           showPagination
